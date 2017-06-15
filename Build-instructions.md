@@ -1,4 +1,4 @@
-1. Clone the repo with `git clone https://github.com/icecream95/zxtk.git` (you obviously need the git installed: get it from the repo's on Linux or visit the git download page at [https://git-scm.org/downloads](git-scm.org/downloads))
+1. Clone the repo with `git clone https://github.com/icecream95/zxtk.git` (you obviously need the git installed: get it from the repo's on Linux or visit the git download page at [git-scm.org/downloads](https://git-scm.org/downloads))
 2. Enter the directory with `cd zxtk`
 3. If there is a specific branch you want (which isn't very likely at the moment) get it with `git checkout <branch>`
 4. `git submodule update --init --recursive`. This clones Google Test (and any other future sub-repositories).
