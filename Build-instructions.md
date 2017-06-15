@@ -6,3 +6,5 @@
 6. For Linux, `cmake .. -DCMAKE_CXX_FLAGS='-std=c++1x -Wall'` The `-Wall` is optional and makes gcc (or clang) display more warnings. If you want to try out c++17 file-system support (to be added some time in the future) you need to replace `-std=c++1x` with `-std=c++1z` or `-std=c++17` (if you don't have CMake, it should be in the repo's). Compile zxtk with `make`
 
     On Windows, do something like `cmake -G "Visual Studio 15 2017 Win64" ..` depending on your compiler version (MSYS or Cygwin users follow Linux instructions) and open build\zxtk.sln
+
+Check the build status for the latest commit at [travis-ci.org/icecream95/zxtk](https://travis-ci.org/icecream95/zxtk) for Linux and [ci.appveyor.com/project/icecream95/zxtk](https://ci.appveyor.com/project/icecream95/zxtk) for Windows
