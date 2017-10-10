@@ -4,7 +4,7 @@
 4. `git submodule update --init --recursive`. This clones Google Test (and any other future sub-repositories).
 5. `mkdir build && cd build` (or `mkdir build64 && cd build64` if that's the way you like doing it)
 6. For Linux, `cmake .. -DCMAKE_CXX_FLAGS='-std=c++1x -Wall'` The `-Wall` is optional and makes gcc (or clang) display more warnings. If you want to try out c++17 file-system support (to be added some time in the future) you need to replace `-std=c++1x` with `-std=c++1z` or `-std=c++17`. Compile zxtk with `make`, use `./tests` to make sure everything is working and `./zxtk` should run zxtk.
-
-    On Windows, do something like `cmake -G "Visual Studio 15 2017 Win64" ..` depending on your compiler version (MSYS or Cygwin users follow Linux instructions) and open build\zxtk.sln
+On Windows, do something like `cmake -G "Visual Studio 15 2017 Win64" ..` depending on your compiler version (MSYS or Cygwin users follow Linux instructions) and open build\zxtk.sln
+7. If you are a developer, you will probably want to install doxygen and build the documentation using `doxygen` in the root directory of zxtk. The documentation will be in the docs directory. To look at the html version of the docs use `my-favorite-web-browser docs/html/index.html` (`docs\html\index.html` on Windows)
 
 Check the build status for the latest commit at [travis-ci.org/icecream95/zxtk](https://travis-ci.org/icecream95/zxtk) for Linux and [ci.appveyor.com/project/icecream95/zxtk](https://ci.appveyor.com/project/icecream95/zxtk) for Windows
